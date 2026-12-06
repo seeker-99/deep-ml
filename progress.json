@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:14:27.471Z",
+  "generated_at": "2026-12-06T03:20:37.637Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -221,6 +221,19 @@
       "last_pushed_at": "2026-12-05T15:14:25.390Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:1112": {
+      "kind": "problem",
+      "id": "1112",
+      "title": "Delete Duplicate Emails Keeping One",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1112",
+      "path": "problems/1112-delete-duplicate-emails-keeping-one",
+      "first_solved_at": "2026-12-06T03:24:50.598Z",
+      "last_pushed_at": "2026-12-06T03:24:50.598Z",
+      "language": "sql",
+      "lines": 6
     }
   }
 }
