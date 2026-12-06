@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:42:57.681Z",
+  "generated_at": "2026-12-06T06:02:23.340Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -414,6 +414,19 @@
       "last_pushed_at": "2026-12-06T05:47:10.592Z",
       "language": "sql",
       "lines": 15
+    },
+    "problem:1184": {
+      "kind": "problem",
+      "id": "1184",
+      "title": "Top Users by Longest Consecutive Visit Streak",
+      "difficulty": "hard",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1184",
+      "path": "problems/1184-top-users-by-longest-consecutive-visit-streak",
+      "first_solved_at": "2026-12-06T06:06:35.964Z",
+      "last_pushed_at": "2026-12-06T06:06:35.964Z",
+      "language": "sql",
+      "lines": 31
     }
   }
 }
