@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**26** solved · 16 problems · 0 labs · 0 math · 10 intuition
+**27** solved · 17 problems · 0 labs · 0 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -25,6 +25,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-06 | [solution](problems/1102-select-specific-columns) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-06 | [solution](problems/1104-sort-results-with-order-by) |
 | [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-12-06 | [solution](problems/1106-top-n-with-limit) |
+| [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-12-06 | [solution](problems/1109-your-first-join) |
 | [Days Warmer Than the Previous Day](https://www.deep-ml.com/problems/1118) | medium | 2026-10-11 | [solution](problems/1118-days-warmer-than-the-previous-day) |
 | [Nth-Highest Salary with Ties and NULL](https://www.deep-ml.com/problems/1110) | medium | 2026-10-12 | [solution](problems/1110-nth-highest-salary-with-ties-and-null) |
 | [Salary Difference Between Departments with Conditional Aggregation](https://www.deep-ml.com/problems/1124) | medium | 2026-10-13 | [solution](problems/1124-salary-difference-between-departments-with-conditional-aggregation) |
