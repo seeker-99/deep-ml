@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:02:23.340Z",
+  "generated_at": "2026-12-06T07:21:08.899Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -424,9 +424,9 @@
       "url": "https://www.deep-ml.com/problems/1184",
       "path": "problems/1184-top-users-by-longest-consecutive-visit-streak",
       "first_solved_at": "2026-12-06T06:06:35.964Z",
-      "last_pushed_at": "2026-12-06T06:06:35.964Z",
+      "last_pushed_at": "2026-12-06T07:21:08.912Z",
       "language": "sql",
-      "lines": 31
+      "lines": 11
     }
   }
 }
