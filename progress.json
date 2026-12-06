@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:37:47.355Z",
+  "generated_at": "2026-12-06T03:38:29.483Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -299,6 +299,19 @@
       "last_pushed_at": "2026-12-06T03:42:00.297Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1106": {
+      "kind": "problem",
+      "id": "1106",
+      "title": "Top N with LIMIT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1106",
+      "path": "problems/1106-top-n-with-limit",
+      "first_solved_at": "2026-12-06T03:42:42.595Z",
+      "last_pushed_at": "2026-12-06T03:42:42.595Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
