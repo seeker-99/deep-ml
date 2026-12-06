@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 20 problems · 0 labs · 0 math · 10 intuition
+**31** solved · 20 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Days Warmer Than the Previous Day](https://www.deep-ml.com/problems/1118) | medium | 2026-10-11 | [solution](problems/1118-days-warmer-than-the-previous-day) |
 | [Nth-Highest Salary with Ties and NULL](https://www.deep-ml.com/problems/1110) | medium | 2026-10-12 | [solution](problems/1110-nth-highest-salary-with-ties-and-null) |
 | [Salary Difference Between Departments with Conditional Aggregation](https://www.deep-ml.com/problems/1124) | medium | 2026-10-13 | [solution](problems/1124-salary-difference-between-departments-with-conditional-aggregation) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Join Row Counts: Duplicate Keys, Unmatched Rows and NULLs](https://www.deep-ml.com/math-problems/647) | medium | 2026-12-06 | [solution](math/0647-join-row-counts-duplicate-keys-unmatched-rows-and-nulls) |
 
 ## Intuition
 
