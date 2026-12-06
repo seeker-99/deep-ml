@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 15 problems · 0 labs · 0 math · 10 intuition
+**26** solved · 16 problems · 0 labs · 0 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-06 | [solution](problems/1108-average-per-group) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-08-11 | [solution](problems/0070-calculate-image-brightness) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-06 | [solution](problems/1107-count-rows-per-group) |
 | [Delete Duplicate Emails Keeping One](https://www.deep-ml.com/problems/1112) | easy | 2026-12-06 | [solution](problems/1112-delete-duplicate-emails-keeping-one) |
