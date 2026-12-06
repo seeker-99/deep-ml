@@ -1,4 +1,7 @@
+-- your query
 SELECT DISTINCT salary
-FROM employee
+from employee
+where salary IS NOT NULL
 ORDER BY salary DESC
-LIMIT 1 OFFSET 2; -- Change OFFSET to (N - 1)
+limit 1 offset 2
+-- order by emp_id desc
