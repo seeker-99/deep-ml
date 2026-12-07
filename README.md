@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 23 problems · 0 labs · 1 math · 10 intuition
+**35** solved · 24 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Running Total and Moving Average with Window Frames](https://www.deep-ml.com/problems/1116) | medium | 2026-12-07 | [solution](problems/1116-running-total-and-moving-average-with-window-frames) |
 | [Salary Difference Between Departments with Conditional Aggregation](https://www.deep-ml.com/problems/1124) | medium | 2026-10-13 | [solution](problems/1124-salary-difference-between-departments-with-conditional-aggregation) |
 | [Top-3 Salaries Per Department](https://www.deep-ml.com/problems/1111) | medium | 2026-12-06 | [solution](problems/1111-top-3-salaries-per-department) |
+| [Top-N Percent by Group with NTILE](https://www.deep-ml.com/problems/1125) | medium | 2026-12-07 | [solution](problems/1125-top-n-percent-by-group-with-ntile) |
 | [Top Users by Longest Consecutive Visit Streak](https://www.deep-ml.com/problems/1184) | hard | 2026-12-06 | [solution](problems/1184-top-users-by-longest-consecutive-visit-streak) |
 
 ## Math
