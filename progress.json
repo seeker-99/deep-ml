@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:21:08.899Z",
+  "generated_at": "2026-12-07T06:40:09.233Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -427,6 +427,19 @@
       "last_pushed_at": "2026-12-06T07:21:08.912Z",
       "language": "sql",
       "lines": 11
+    },
+    "problem:1116": {
+      "kind": "problem",
+      "id": "1116",
+      "title": "Running Total and Moving Average with Window Frames",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1116",
+      "path": "problems/1116-running-total-and-moving-average-with-window-frames",
+      "first_solved_at": "2026-12-07T06:44:22.211Z",
+      "last_pushed_at": "2026-12-07T06:44:22.211Z",
+      "language": "sql",
+      "lines": 7
     }
   }
 }
