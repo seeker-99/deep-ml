@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:42:44.770Z",
+  "generated_at": "2026-12-13T17:09:13.880Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -453,6 +453,19 @@
       "last_pushed_at": "2026-12-07T06:46:58.043Z",
       "language": "sql",
       "lines": 16
+    },
+    "problem:2336": {
+      "kind": "problem",
+      "id": "2336",
+      "title": "Join Three Tables: Order Totals from Line Items",
+      "difficulty": "medium",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2336",
+      "path": "problems/2336-join-three-tables-order-totals-from-line-items",
+      "first_solved_at": "2026-12-13T17:13:29.584Z",
+      "last_pushed_at": "2026-12-13T17:13:29.584Z",
+      "language": "sql",
+      "lines": 13
     }
   }
 }
