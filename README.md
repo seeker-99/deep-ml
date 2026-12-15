@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**46** solved · 35 problems · 0 labs · 1 math · 10 intuition
+**47** solved · 36 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-15 | [solution](problems/2322-add-columns-computed-from-other-columns) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-06 | [solution](problems/1108-average-per-group) |
 | [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-15 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-08-11 | [solution](problems/0070-calculate-image-brightness) |
