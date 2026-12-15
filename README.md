@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**40** solved · 29 problems · 0 labs · 1 math · 10 intuition
+**41** solved · 30 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-12-06 | [solution](problems/1109-your-first-join) |
 | [Compare Each Row with the Previous One](https://www.deep-ml.com/problems/2327) | medium | 2026-12-15 | [solution](problems/2327-compare-each-row-with-the-previous-one) |
 | [Days Warmer Than the Previous Day](https://www.deep-ml.com/problems/1118) | medium | 2026-10-11 | [solution](problems/1118-days-warmer-than-the-previous-day) |
+| [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-15 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
 | [Join Three Tables: Order Totals from Line Items](https://www.deep-ml.com/problems/2336) | medium | 2026-12-13 | [solution](problems/2336-join-three-tables-order-totals-from-line-items) |
 | [Nth-Highest Salary with Ties and NULL](https://www.deep-ml.com/problems/1110) | medium | 2026-10-12 | [solution](problems/1110-nth-highest-salary-with-ties-and-null) |
 | [Running Total and Moving Average with Window Frames](https://www.deep-ml.com/problems/1116) | medium | 2026-12-07 | [solution](problems/1116-running-total-and-moving-average-with-window-frames) |
