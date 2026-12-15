@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**38** solved · 27 problems · 0 labs · 1 math · 10 intuition
+**39** solved · 28 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-06 | [solution](problems/1103-filter-rows-with-where) |
 | [Filter Rows with WHERE, Then Groups with HAVING](https://www.deep-ml.com/problems/2217) | easy | 2026-12-06 | [solution](problems/2217-filter-rows-with-where-then-groups-with-having) |
 | [Find Duplicate Signups on a Composite Key](https://www.deep-ml.com/problems/2218) | easy | 2026-12-06 | [solution](problems/2218-find-duplicate-signups-on-a-composite-key) |
+| [Left Join and Find the Rows That Did Not Match](https://www.deep-ml.com/problems/2328) | easy | 2026-12-15 | [solution](problems/2328-left-join-and-find-the-rows-that-did-not-match) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-08-11 | [solution](problems/0001-matrix-vector-dot-product) |
 | [One-Hot Encoding of Nominal Values](https://www.deep-ml.com/problems/34) | easy | 2026-08-10 | [solution](problems/0034-one-hot-encoding-of-nominal-values) |
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-06 | [solution](problems/1105-remove-duplicates-with-distinct) |

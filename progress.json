@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T05:34:26.684Z",
+  "generated_at": "2026-12-15T05:44:46.705Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -492,6 +492,19 @@
       "last_pushed_at": "2026-12-15T05:38:44.261Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:2328": {
+      "kind": "problem",
+      "id": "2328",
+      "title": "Left Join and Find the Rows That Did Not Match",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2328",
+      "path": "problems/2328-left-join-and-find-the-rows-that-did-not-match",
+      "first_solved_at": "2026-12-15T05:49:04.030Z",
+      "last_pushed_at": "2026-12-15T05:49:04.030Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
