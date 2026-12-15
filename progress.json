@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:09:13.880Z",
+  "generated_at": "2026-12-15T05:12:35.896Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -466,6 +466,19 @@
       "last_pushed_at": "2026-12-13T17:13:29.584Z",
       "language": "sql",
       "lines": 13
+    },
+    "problem:2329": {
+      "kind": "problem",
+      "id": "2329",
+      "title": "Count Values and Build a Two-Way Table",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2329",
+      "path": "problems/2329-count-values-and-build-a-two-way-table",
+      "first_solved_at": "2026-12-15T05:16:53.442Z",
+      "last_pushed_at": "2026-12-15T05:16:53.442Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
