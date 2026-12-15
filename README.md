@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**42** solved · 31 problems · 0 labs · 1 math · 10 intuition
+**43** solved · 32 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-06 | [solution](problems/1105-remove-duplicates-with-distinct) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-06 | [solution](problems/1101-select-all-rows) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-06 | [solution](problems/1102-select-specific-columns) |
+| [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-15 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-06 | [solution](problems/1104-sort-results-with-order-by) |
 | [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-12-06 | [solution](problems/1106-top-n-with-limit) |
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-12-06 | [solution](problems/1109-your-first-join) |

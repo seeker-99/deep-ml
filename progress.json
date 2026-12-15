@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:56:28.804Z",
+  "generated_at": "2026-12-15T06:59:59.896Z",
   "items": {
     "problem:16": {
       "kind": "problem",
@@ -542,6 +542,19 @@
       "path": "problems/1128-handle-missing-data-in-pandas-dropna-fillna",
       "first_solved_at": "2026-12-15T06:59:03.745Z",
       "last_pushed_at": "2026-12-15T07:00:46.167Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:2321": {
+      "kind": "problem",
+      "id": "2321",
+      "title": "Sort a Table and Take the Top Rows per Group",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2321",
+      "path": "problems/2321-sort-a-table-and-take-the-top-rows-per-group",
+      "first_solved_at": "2026-12-15T07:04:17.505Z",
+      "last_pushed_at": "2026-12-15T07:04:17.505Z",
       "language": "python",
       "lines": 12
     }
