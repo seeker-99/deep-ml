@@ -7,6 +7,7 @@ def count_plans(df):
 
     base = len(df)
     shares = counts/base
+    
     # shares = df['plan'].value_counts(normalize=True)
     table = pd.crosstab(df['plan'], df['channel'])
     return (counts, shares,table)
