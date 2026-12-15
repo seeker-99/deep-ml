@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 34 problems · 0 labs · 1 math · 10 intuition
+**46** solved · 35 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Days Warmer Than the Previous Day](https://www.deep-ml.com/problems/1118) | medium | 2026-10-11 | [solution](problems/1118-days-warmer-than-the-previous-day) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-15 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
 | [Join Three Tables: Order Totals from Line Items](https://www.deep-ml.com/problems/2336) | medium | 2026-12-13 | [solution](problems/2336-join-three-tables-order-totals-from-line-items) |
+| [Monthly Totals from Daily Rows](https://www.deep-ml.com/problems/2324) | medium | 2026-12-15 | [solution](problems/2324-monthly-totals-from-daily-rows) |
 | [Nth-Highest Salary with Ties and NULL](https://www.deep-ml.com/problems/1110) | medium | 2026-10-12 | [solution](problems/1110-nth-highest-salary-with-ties-and-null) |
 | [Running Total and Moving Average with Window Frames](https://www.deep-ml.com/problems/1116) | medium | 2026-12-07 | [solution](problems/1116-running-total-and-moving-average-with-window-frames) |
 | [Salary Difference Between Departments with Conditional Aggregation](https://www.deep-ml.com/problems/1124) | medium | 2026-10-13 | [solution](problems/1124-salary-difference-between-departments-with-conditional-aggregation) |
