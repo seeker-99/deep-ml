@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**37** solved · 26 problems · 0 labs · 1 math · 10 intuition
+**38** solved · 27 problems · 0 labs · 1 math · 10 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-06 | [solution](problems/1108-average-per-group) |
+| [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-15 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Calculate Image Brightness](https://www.deep-ml.com/problems/70) | easy | 2026-08-11 | [solution](problems/0070-calculate-image-brightness) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-06 | [solution](problems/1107-count-rows-per-group) |
 | [Count Values and Build a Two-Way Table](https://www.deep-ml.com/problems/2329) | easy | 2026-12-15 | [solution](problems/2329-count-values-and-build-a-two-way-table) |
